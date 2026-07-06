@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 
 import tkinter as tk
 from tkinter import filedialog
@@ -15,10 +16,17 @@ import forLabel
 from pytubefix import YouTube
 from pytubefix import Playlist
 
+def relPath(targetFile):
+    try:
+        relative = sys.MEIPASS
+    except AttributeError:
+        relative = Path(__file__).resolve().parent
+
+    return os.path.join(relative, targetFile)
 
 root = tk.Tk()
 root.title("Download Youtube Videos and Playlists")
-app_icon = tk.PhotoImage(file=os.path.join(sys._MEIPASS, "Icon-DownloadYT.png"))
+app_icon = tk.PhotoImage(file=relPath("Icon-DownloadYT.png"))
 root.iconphoto(True, app_icon)
 
 targetIsVideo = True
