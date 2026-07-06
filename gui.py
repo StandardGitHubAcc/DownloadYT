@@ -12,12 +12,12 @@ from pathlib import Path
 import forLabel
 
 #pytube wasn't working so using pytubefix instead, which is the same thing but kept up to date
-from pytubefix import YouTube #from pytube import YouTube
+from pytubefix import YouTube
 from pytubefix import Playlist
 
 
 root = tk.Tk()
-root.title("Download Youtube Videos")
+root.title("Download Youtube Videos and Playlists")
 app_icon = tk.PhotoImage(file=os.path.join(sys._MEIPASS, "Icon-DownloadYT.png"))
 root.iconphoto(True, app_icon)
 

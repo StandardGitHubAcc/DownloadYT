@@ -1,1 +1,1 @@
-pyinstaller gui.py --onefile --add-data="Icon-DownloadYT.png;." --icon=DownloadYT3.ico --noconsole
+pyinstaller gui.py --onefile --name="YouTube Downloader" --add-data="Icon-DownloadYT.png;." --icon=DownloadYT.ico --noconsole

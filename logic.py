@@ -11,7 +11,7 @@
 
 #https://github.com/JuanBindez/pytubefix
 #pytube wasn't working so using pytubefix instead, which is the same thing but kept up to date
-from pytubefix import YouTube #from pytube import YouTube
+from pytubefix import YouTube
 from pytubefix import Playlist
 
 # hopefully this will keep the program working for longer
