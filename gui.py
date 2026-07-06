@@ -5,6 +5,7 @@ from tkinter import ttk
 from tkinter import font
 
 import os
+import sys
 from pathlib import Path
 
 
@@ -17,7 +18,8 @@ from pytubefix import Playlist
 
 root = tk.Tk()
 root.title("Download Youtube Videos")
-
+app_icon = tk.PhotoImage(file=os.path.join(sys._MEIPASS, "Icon-DownloadYT3.png"))
+root.iconphoto(True, app_icon)
 
 targetIsVideo = True
 titleVar = tk.StringVar()
