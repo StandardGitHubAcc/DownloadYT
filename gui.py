@@ -18,7 +18,7 @@ from pytubefix import Playlist
 
 root = tk.Tk()
 root.title("Download Youtube Videos")
-app_icon = tk.PhotoImage(file=os.path.join(sys._MEIPASS, "Icon-DownloadYT3.png"))
+app_icon = tk.PhotoImage(file=os.path.join(sys._MEIPASS, "Icon-DownloadYT.png"))
 root.iconphoto(True, app_icon)
 
 targetIsVideo = True

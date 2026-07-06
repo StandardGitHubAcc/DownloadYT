@@ -1,0 +1,1 @@
+pyinstaller gui.py --onefile --add-data="Icon-DownloadYT.png;." --icon=DownloadYT3.ico --noconsole
