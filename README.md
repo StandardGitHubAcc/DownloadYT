@@ -13,3 +13,5 @@ To turn into an executable:
 4. Run the command found in `pyinstallerCMD.txt`
 5. Move the executable in `dist` to wherever you want it.
 6. Delete `build`, `dist`, and `YouTube Downloader.spec`
+
+The resulting executable will only work on the operating system that it was created on (i.e. Windows 10), but the script should work no matter the platform.
